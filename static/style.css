@@ -1,0 +1,492 @@
+/* Reset & base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #196304; /* Change this to any color you like */
+}
+
+
+/* Top bar */
+.top-bar {
+    background: #f4f4f4;
+    color: #333;
+    padding: 8px 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #001f3f;
+    padding: 10px 30px;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+.logo span {
+    color: #28a745;
+}
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color:#ffcc00;
+    font-size: 15px;
+}
+nav a:hover {
+    color: #28a745;
+}
+.donate-button {
+    background-color: #28a745;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white !important;
+    font-weight: bold;
+}
+
+/* Hero section */
+.hero {
+    background-image: url("/static/banner.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px #000;
+}
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 3px #000;
+}
+
+/* Buttons */
+.button {
+    background-color: #28a745;
+    color: #fff;
+    padding: 12px 25px;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 0;
+}
+.button:hover {
+    background-color: #218838;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+.hero-box {
+    background-color: rgba(214, 204, 204, 0.755); /* black with 50% opacity */
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 700px;
+    margin: 0 auto 100px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.hero-box h1,
+.hero-box p {
+    color: #01243e;
+    text-shadow: none;
+}
+/* Style for donate page */
+body.donate-page {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url("/static/donate-bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+.header-bar {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 15px 30px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.back-home {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.donation-form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px);
+    padding: 20px;
+}
+
+form {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #4CAF50;
+}
+
+.input-box {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border-radius: 6px;
+    border: 1px solid #cccccca1;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #45a049;
+}
+.thankyou-container {
+    text-align: center;
+    margin-top: 100px;
+    font-family: 'Segoe UI', sans-serif;
+    color: #2e7d32;
+    text-shadow: 1px 1px 2px #ccc;
+}
+
+.thankyou-container h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.thankyou-container p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.thankyou-container .button {
+    background-color: #4CAF50;
+    padding: 12px 24px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.thankyou-container .button:hover {
+    background-color: #388e3c;
+}
+.donate-flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 40px;
+    flex-wrap: wrap; /* Allows responsiveness */
+}
+
+.donate-image img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+}
+
+
+body.donate-page {
+    background-image: url("/static/donate_bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+/* Full-page background for donate page */
+.donate-page {
+    background-image: url("/static/YOUR_IMAGE_NAME.jpg");  /* Replace with your actual image name */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.donate-container {
+    display: flex;
+    justify-content: flex-end;  /* Align to right */
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding-right: 50px;  /* Optional: adds space from the edge */
+}
+
+
+/* Form Styling */
+.donate-form {
+    background-color: rgba(255, 255, 255, 0.9); /* translucent white */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(243, 146, 146, 0.2);
+    max-width: 400px;
+    width: 90%;
+}
+.back-home {
+    margin-top: 10px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.button:hover {
+    background-color: #45a049;
+}
+.thankyou-page {
+    background-image: url("/static/thankyou_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;  /* <-- This moves the box to the top */
+    padding-top: 60px;         /* Space from top */
+    color: rgb(8, 37, 1);
+    font-family: Arial, sans-serif;
+    text-shadow: 1px 1px 5px #393333;
+}
+
+.thankyou-message-box {
+    background-color: rgba(190, 152, 152, 0.5);  /* translucent box */
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 600px;
+}
+
+.thankyou-message-box h1 {
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.thankyou-message-box p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.button:hover {
+    background-color: #45a049;
+}
+.about-page {
+    background-color: #022d44;
+    color: #333;
+    padding: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.about-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgb(255, 199, 233);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.about-container h1 {
+    color: #082247;
+    margin-bottom: 20px;
+}
+nav {
+    background-color: #033456;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(221, 210, 8);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+.donor-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    padding: 20px;
+}
+
+.donor-container {
+    max-width: 1000px;
+    color: #2e5c2f;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: left;
+}
+
+.donor-container h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #2e5c2f;
+}
+
+.donor-container .intro {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.donor-sections {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.donor-block {
+    flex: 1 1 300px;
+    background-color: #f6f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.donor-block h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #216421;
+}
+
+.donor-block ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.donor-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+.info-page {
+    height: 100vh;
+    margin: 0;
+    background-color: #02265e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.info-box {
+    background: rgb(242, 197, 197);
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 800px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.info-box h1 {
+    color: #2e7d32;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.info-box h2 {
+    color: #388e3c;
+    margin-top: 20px;
+}
+
+.info-box p, .info-box ul {
+    color: #03005c;
+    line-height: 1.6;
+}
+
+.info-box ul {
+    list-style: disc inside;
+}
+
+.button-group {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.button-group .button {
+    background-color: #4CAF50;
+    color: rgb(255, 250, 250);
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+.button-group .button:hover {
+    background-color: #388e3c;
+}
