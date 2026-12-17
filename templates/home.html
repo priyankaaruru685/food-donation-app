@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KindHeart Kitchen | Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            Diverting excess food to the hungry people since 2025
+        </div>
+        <div class="navbar">
+            <div class="logo">KindHeart<span>Kitchen</span></div>
+            <nav>
+    <a href="{{ url_for('about') }}">About Us</a>
+    <a href="{{ url_for('donors') }}">Food Donors</a>
+    <a href="{{ url_for('volunteers') }}">Volunteers</a>
+    <a href="{{ url_for('admin') }}">Admin</a>
+    <a href="{{ url_for('fundraiser') }}" class="btn btn-outline-success btn-lg">Support Us</a>
+    <a href="{{ url_for('donate') }}" class="donate-button">❤️ Donate Food</a>
+</nav>
+
+
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <div class="hero-box">
+                <h1>Join Us in the Fight Against Hunger</h1>
+                <p>KindHeart Kitchen donates food to those who need it most. Every meal matters, and you can make a difference today.</p>
+            </div>
+            <div class="hero-buttons">
+                <a href="{{ url_for('donate') }}" class="button">Donate Food</a>
+                <a href="{{ url_for('view_donations') }}" class="button">View Donations</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

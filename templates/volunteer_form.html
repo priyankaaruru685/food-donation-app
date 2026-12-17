@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Volunteer Signup - KindHeart Kitchen</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="info-page">
+
+    <div class="info-box">
+        <h1>Become a Volunteer</h1>
+        <form action="/submit_volunteer" method="POST">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required class="input-box">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required class="input-box">
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required class="input-box">
+
+            <label for="availability">Availability:</label>
+            <input type="text" id="availability" name="availability" placeholder="e.g., Weekends, Evenings" class="input-box">
+
+            <label for="skills">Special Skills:</label>
+            <textarea id="skills" name="skills" class="input-box" rows="4"></textarea>
+
+            <button type="submit" class="submit-button">Submit</button>
+        </form>
+        <br>
+        <a href="/volunteer" class="button">Become a Volunteer</a>
+        <p>
+            Thank you for your interest in volunteering with KindHeart Kitchen! Your support is invaluable in our mission to donate food and help those in need.
+
+        <a href="/" class="button">← Back to Home</a>
+    </div>
+
+</body>
+</html>

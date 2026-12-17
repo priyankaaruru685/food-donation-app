@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - KindHeart Kitchen</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 220px;
+            background-color: #343a40;
+            height: 100vh;
+            color: white;
+            padding: 20px;
+            position: fixed;
+        }
+
+        .sidebar h2 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            text-align: center;
+            color: #f8f9fa;
+        }
+
+        .sidebar a {
+            display: block;
+            color: #ced4da;
+            text-decoration: none;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 4px;
+        }
+
+        .sidebar a:hover {
+            background-color: #495057;
+            color: white;
+        }
+
+        .main-content {
+            margin-left: 240px;
+            padding: 30px;
+            flex-grow: 1;
+        }
+
+        .main-content h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .export-buttons {
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+
+        .export-buttons a {
+            text-decoration: none;
+            background-color: #198754;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-right: 15px;
+        }
+
+        .export-buttons a:hover {
+            background-color: #157347;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        th {
+            background-color: #e9ecef;
+        }
+
+        form {
+            display: flex;
+            gap: 10px;
+        }
+
+        select, button {
+            padding: 6px 10px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0b5ed7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Admin Panel</h2>
+        <a href="/">Home</a>
+        <a href="/view">View Donations</a>
+        <a href="/view_volunteers">View Volunteers</a>
+        <a href="/logout">Logout</a>
+    </div>
+
+    <div class="main-content">
+        <h1>Welcome, Admin!</h1>
+        <p>You can manage and export data below:</p>
+
+        <div class="export-buttons">
+            <a href="/export_donations">Export Donations</a>
+            <a href="/export_volunteers">Export Volunteers</a>
+        </div>
+
+        <h2>All Donations</h2>
+        <table>
+            <tr>
+                <th>Donor</th>
+                <th>Phone</th>
+                <th>Food</th>
+                <th>Quantity</th>
+                <th>Location</th>
+                <th>Status</th>
+                <th>Update</th>
+            </tr>
+            {% for d in donations %}
+            <tr>
+                <td>{{ d.donor }}</td>
+                <td>{{ d.phone }}</td>
+                <td>{{ d.food }}</td>
+                <td>{{ d.quantity }} {{ d.unit }}</td>
+                <td>{{ d.location }}</td>
+                <td>{{ d.status }}</td>
+                <td>
+                    <form method="POST" action="/update_status/{{ d.id }}">
+                        <select name="status">
+                            <option value="Pending" {% if d.status == 'Pending' %}selected{% endif %}>Pending</option>
+                            <option value="Accepted" {% if d.status == 'Accepted' %}selected{% endif %}>Accepted</option>
+                            <option value="Delivered" {% if d.status == 'Delivered' %}selected{% endif %}>Delivered</option>
+                        </select>
+                        <button type="submit">Update</button>
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Donate Food - KindHeart Kitchen</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="donate-page">
+    <div class="donate-container">
+        <div class="donate-form-box">
+            <form method="POST" class="donate-form">
+                <h2>Donate Food</h2>
+
+                <label for="donor">Donor Name:</label>
+                <input type="text" name="donor" class="input-box" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" name="phone" class="input-box" required>
+
+                <label for="food">Food Item:</label>
+                <input type="text" name="food" class="input-box" required>
+
+                <label for="quantity">Quantity:</label>
+                <div style="display: flex; gap: 10px;">
+                    <input type="number" name="quantity" class="input-box" style="flex: 2;" required>
+                    <select name="unit" class="input-box" style="flex: 1;" required>
+                        <option value="kg">kg</option>
+                        <option value="liters">liters</option>
+                        <option value="packs">packs</option>
+                        <option value="pieces">pieces</option>
+                    </select>
+                </div>
+
+                <label for="location">Location:</label>
+                <input type="text" name="location" class="input-box" required>
+
+                <button type="submit" class="submit-button">Submit Donation</button>
+            </form>
+
+            <!-- Back to home button -->
+            <div class="back-home">
+                <a href="/" class="button">← Back to Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
