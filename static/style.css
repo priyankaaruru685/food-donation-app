@@ -119,7 +119,7 @@ body.donate-page {
     margin: 0;
     padding: 0;
     font-family: Arial, sans-serif;
-    background: url("/static/donate-bg.jpg") no-repeat center center fixed;
+    background: url("/static/donate_bg.png") no-repeat center center fixed;
     background-size: cover;
 }
 
@@ -242,7 +242,7 @@ body.donate-page {
 }
 /* Full-page background for donate page */
 .donate-page {
-    background-image: url("/static/YOUR_IMAGE_NAME.jpg");  /* Replace with your actual image name */
+    background-image: url("/static/donate_bg.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
